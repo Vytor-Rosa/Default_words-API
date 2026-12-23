@@ -7,7 +7,7 @@ app.use(express.json());
 
 let words = {
     usernames : [
-        "root", "admin", "tech", "n/a", "manager", "adm", "3comcso", "adminttd",
+        "root", "admin", "tech", "", "manager", "adm", "3comcso", "adminttd",
         "debug", "(none)", "security", "recovery", "operator", "Administrator",
         "monitor", "Type User: FORCE", "User", "volition", "sysadm", "none",
         "dhs3mt", "diag", "adfexc", "ftp_admi", "mtch", "install", "mtcl",
@@ -96,7 +96,7 @@ let words = {
         "w0rkplac3rul3s", "barricade", "smcadmin / administrator / (none)", "Multi",
         "often blank", "Protector", "speedxess", "passwort", "SSA", "stratauser",
         "Symbol", "TANDBERG", "10023", "xbox", "telco", "admin_1", "tellabs#1",
-        "tiaranet", "talent", "imss7.0", "extendnet", "enter", "NAU", "HTTP",
+        "tiaranet", "talent", "imss7.0", "extendnet", "enter", "NAU", "HTTP", "TAIL",
         "166816", "visual", "SESAME", "wyse", "winterm", "Fireport", "r@p8p0r+",
         "1502", "xd", "2222", "x-admin", "22222", "111111", "zoomadsl", "expert03", "@dsl_xilno"
     ]
