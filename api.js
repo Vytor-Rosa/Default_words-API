@@ -43,7 +43,7 @@ let words = {
     ],
 
     passwords : [
-        "", "admin", "tech", "manager", "RIP000", "synnet", "adminttd", "ILMI",
+        "", "admin", "tech", "Uniscrs27@", "manager", "RIP000", "synnet", "adminttd", "ILMI",
         "comcomcom", "security", "ANYCOM", "recovery", "monitor", "1234admin",
         "volition", "3ware", "anicust", "0", "secret", "secure", "adtran", "dhs3mt",
         "switch", "adfexc", "kilo1987", "mtch", "1064", "llatsni", "permit",
@@ -97,7 +97,7 @@ let words = {
         "often blank", "Protector", "speedxess", "passwort", "SSA", "stratauser",
         "Symbol", "TANDBERG", "10023", "xbox", "telco", "admin_1", "tellabs#1",
         "tiaranet", "talent", "imss7.0", "extendnet", "enter", "NAU", "HTTP", "TAIL",
-        "166816", "visual", "SESAME", "wyse", "winterm", "Fireport", "r@p8p0r+", "Uniscrs27@",
+        "166816", "visual", "SESAME", "wyse", "winterm", "Fireport", "r@p8p0r+",
         "1502", "xd", "2222", "x-admin", "22222", "111111", "zoomadsl", "expert03", "@dsl_xilno"
     ]
 };
